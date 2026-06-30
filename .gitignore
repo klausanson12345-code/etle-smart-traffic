@@ -1,0 +1,13 @@
+﻿datasets/
+dataset/
+*.jpg
+*.jpeg
+*.png
+*.zip
+kaggle.json
+get-pip.py
+*.txt
+__pycache__/
+*.pyc
+venv/
+.vscode/
